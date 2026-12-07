@@ -8,6 +8,7 @@ Now I build the systems that do that work instead.
 
 - **An Instagram page that runs itself.** Every day it finds AI news, writes the script, renders a captioned reel in code and posts it.
 - **Daily outreach.** Finds leads, writes personal emails, sends them and follows up, with a tracker I can edit like a spreadsheet.
+- **[Venture OS](https://github.com/SayankSinghDhunna/venture-os).** How I run many projects at once across many Claude Code chats. Every chat hands off its work, it all lands in one inbox, and a dashboard shows what's waiting on me.
 - **A reel pipeline.** Podcasts, news and screen recordings go in. Vertical reels with captions, motion graphics and sound come out.
 
 ### Building
