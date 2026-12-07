@@ -23,7 +23,14 @@ Now I build the systems that do that work instead.
 2. Find the slow, repeated work that costs the most time.
 3. Build the fix, and hand it over running.
 
-**Tools I use most:** Claude Code, Node.js, Python, Playwright, FFmpeg, Whisper, HyperFrames, Vercel.
+### Tools I use most
+
+| | |
+|---|---|
+| **Build** | Claude Code, Antigravity, Node.js, Python |
+| **Automate** | n8n, Zapier, Apify |
+| **Create** | Higgsfield, Canva, Wispr Flow |
+| **Ship** | Vercel, Codemagic |
 
 <!-- PINNED: add rows here as each repo goes public
 ### Open source
