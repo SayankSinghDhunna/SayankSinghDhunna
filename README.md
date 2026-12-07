@@ -1,0 +1,37 @@
+<img src="./banner.svg" alt="Sayank Singh Dhunna: I learn how a business makes money, then automate what slows it down." width="100%">
+
+Hi, I'm Sayank. I spent my first years in two startup Founder's Offices, running finance, ops and growth. That's where I saw how much of a business is the same manual work, done again every week.
+
+Now I build the systems that do that work instead.
+
+### Running right now, without me
+
+- **An Instagram page that runs itself.** Every day it finds AI news, writes the script, renders a captioned reel in code and posts it.
+- **Daily outreach.** Finds leads, writes personal emails, sends them and follows up, with a tracker I can edit like a spreadsheet.
+- **A reel pipeline.** Podcasts, news and screen recordings go in. Vertical reels with captions, motion graphics and sound come out.
+
+### Building
+
+| | |
+|---|---|
+| **H.A.T.E.** | AI research terminal for Indian equities. Private beta. |
+| **Exhale** | Stress-relief app for iOS and Android. Co-founder, launching soon. |
+
+### How I work
+
+1. Learn how the business actually makes money.
+2. Find the slow, repeated work that costs the most time.
+3. Build the fix, and hand it over running.
+
+**Tools I use most:** Claude Code, Node.js, Python, Playwright, FFmpeg, Whisper, HyperFrames, Vercel.
+
+<!-- PINNED: add rows here as each repo goes public
+### Open source
+- [repo-name](https://github.com/SayankSinghDhunna/repo-name): one line on what it does
+-->
+
+### Work with me
+
+If something in your business is slow, manual or done every week, I'll look at it with you and tell you what's worth automating.
+
+**[sayanksinghdhunna.com](https://sayanksinghdhunna.com)**
