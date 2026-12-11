@@ -1,4 +1,4 @@
-<img src="./banner.svg" alt="Sayank Singh Dhunna: I learn how a business makes money, then automate what slows it down." width="100%">
+<img src="./banner.svg" alt="Sayank Singh Dhunna: Less busywork. More business. AI automation, strategy and operations." width="100%">
 
 Hi, I'm Sayank. I spent my first years in two startup Founder's Offices, running finance, ops and growth. That's where I saw how much of a business is the same manual work, done again every week.
 
@@ -15,8 +15,7 @@ Now I build the systems that do that work instead.
 
 | | |
 |---|---|
-| **H.A.T.E.** | AI research terminal for Indian equities. Private beta. |
-| **Exhale** | Stress-relief app for iOS and Android. Co-founder, launching soon. |
+| **H.A.T.E.** | AI trading terminal for investment bankers and professional traders. Every number comes from a verified source. Private beta. |
 
 ### How I work
 
