@@ -7,7 +7,7 @@ Now I build the systems that do that work instead.
 ### Running right now, without me
 
 - **An Instagram page that runs itself.** Every day it finds AI news, writes the script, renders a captioned reel in code and posts it.
-- **Daily outreach.** Finds leads, writes personal emails, sends them and follows up, with a tracker I can edit like a spreadsheet.
+- **Daily outreach ([Outreach OS](https://github.com/SayankSinghDhunna/outreach-os)).** Finds leads, writes personal emails, sends them and follows up, with a tracker I can edit like a spreadsheet.
 - **[Venture OS](https://github.com/SayankSinghDhunna/venture-os).** How I run many projects at once across many Claude Code chats. Every chat hands off its work, it all lands in one inbox, and a dashboard shows what's waiting on me.
 - **[Clip OS](https://github.com/SayankSinghDhunna/clip-os).** A reel pipeline: one long video goes in, Claude finds the moments worth posting, and captioned vertical reels come out.
 
@@ -36,6 +36,7 @@ Now I build the systems that do that work instead.
 
 - **[Venture OS](https://github.com/SayankSinghDhunna/venture-os):** run many projects through many Claude Code chats without losing track.
 - **[Clip OS](https://github.com/SayankSinghDhunna/clip-os):** one long video in, captioned 9:16 reels out. Runs on your Claude subscription.
+- **[Outreach OS](https://github.com/SayankSinghDhunna/outreach-os):** finds clients, writes the emails, follows up. A free CRM that runs on your Claude subscription, safe by default.
 
 <!-- add a row here as each repo goes public -->
 
