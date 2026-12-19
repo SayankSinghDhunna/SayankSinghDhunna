@@ -37,6 +37,7 @@ Now I build the systems that do that work instead.
 - **[Venture OS](https://github.com/SayankSinghDhunna/venture-os):** run many projects through many Claude Code chats without losing track.
 - **[Clip OS](https://github.com/SayankSinghDhunna/clip-os):** one long video in, captioned 9:16 reels out. Runs on your Claude subscription.
 - **[Outreach OS](https://github.com/SayankSinghDhunna/outreach-os):** finds clients, writes the emails, follows up. A free CRM that runs on your Claude subscription, safe by default.
+- **[Reel Autopilot](https://github.com/SayankSinghDhunna/reel-autopilot):** a faceless page that runs itself. News in, sourced and captioned 9:16 reels out, every fact quoted from a cited source.
 
 <!-- add a row here as each repo goes public -->
 
